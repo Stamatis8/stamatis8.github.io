@@ -38,8 +38,13 @@
             position: absolute;
             inset: 0;
             z-index: -1;
-            background: url("weld-pool-integrated-rotation.png") 50% -35% / cover no-repeat;
-            opacity: 1;              /* lower it (e.g. 0.6) if the text is hard to read */
+
+            --w: max(100vw, 900px);   /* image width: full screen width, but never below 900px */
+
+            background: url("weld-pool-integrated-rotation.png") no-repeat;
+            background-size: var(--w) auto;                              /* height follows the 16:9 ratio */
+            background-position: 50% calc(50% + var(--w) * 0.06);        /* centered, then nudged down by 7% of the image width */
+            opacity: 1;
         }
 
         header h1 {
@@ -54,7 +59,7 @@
             max-width: 600px;
             margin: 2rem auto 5rem auto;   /* top | sides centered | bottom */
             padding: 0 2rem;               /* keeps text off the screen edges on phones */
-            text-align: justify;
+            text-align: center;
         }
 
         /* PROJECT CONTAINER */
