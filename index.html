@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Stamatis Stamatelopoulos</title>
     <style>
         /* MINIMALIST STYLING */
         :root {
@@ -48,10 +48,13 @@
             letter-spacing: -1px;
         }
 
-        header p {
+        .intro {
             font-size: 1.2rem;
             color: var(--accent-color);
             max-width: 600px;
+            margin: 2rem auto 5rem auto;   /* top | sides centered | bottom */
+            padding: 0 2rem;               /* keeps text off the screen edges on phones */
+            text-align: justify;
         }
 
         /* PROJECT CONTAINER */
@@ -138,11 +141,15 @@
     </style>
 </head>
 <body>
-
     <header>
-        <h1>Hi, I'm Stamatis!</h1>
-        <p>I work in the intersection of high-performance computing, computer aided design and physical modeling. Scroll down to see my work.</p>
+    <h1>Hi, I'm Stamatis!</h1>
     </header>
+
+    <p class="intro">
+    I work at the intersection of physical modeling,
+    high-performance computing, and computer aided design. 
+    Scroll down to see my work!    
+    </p>
 
     <main class="portfolio-container">
 
